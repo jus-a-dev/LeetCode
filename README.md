@@ -143,6 +143,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0713-subarray-product-less-than-k](https://github.com/jus-a-dev/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 | [0907-koko-eating-bananas](https://github.com/jus-a-dev/LeetCode/tree/master/0907-koko-eating-bananas) |
 | [1056-capacity-to-ship-packages-within-d-days](https://github.com/jus-a-dev/LeetCode/tree/master/1056-capacity-to-ship-packages-within-d-days) |
+| [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/jus-a-dev/LeetCode/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 | [1335-maximum-candies-allocated-to-k-children](https://github.com/jus-a-dev/LeetCode/tree/master/1335-maximum-candies-allocated-to-k-children) |
 | [2394-count-subarrays-with-score-less-than-k](https://github.com/jus-a-dev/LeetCode/tree/master/2394-count-subarrays-with-score-less-than-k) |
 | [2614-maximum-count-of-positive-integer-and-negative-integer](https://github.com/jus-a-dev/LeetCode/tree/master/2614-maximum-count-of-positive-integer-and-negative-integer) |
@@ -285,6 +286,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0287-find-the-duplicate-number](https://github.com/jus-a-dev/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0768-partition-labels](https://github.com/jus-a-dev/LeetCode/tree/master/0768-partition-labels) |
 | [0908-middle-of-the-linked-list](https://github.com/jus-a-dev/LeetCode/tree/master/0908-middle-of-the-linked-list) |
+| [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/jus-a-dev/LeetCode/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 | [2216-delete-the-middle-node-of-a-linked-list](https://github.com/jus-a-dev/LeetCode/tree/master/2216-delete-the-middle-node-of-a-linked-list) |
 | [2265-partition-array-according-to-given-pivot](https://github.com/jus-a-dev/LeetCode/tree/master/2265-partition-array-according-to-given-pivot) |
 | [2551-apply-operations-to-an-array](https://github.com/jus-a-dev/LeetCode/tree/master/2551-apply-operations-to-an-array) |
@@ -453,6 +455,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0326-power-of-three](https://github.com/jus-a-dev/LeetCode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/jus-a-dev/LeetCode/tree/master/0342-power-of-four) |
 | [1014-k-closest-points-to-origin](https://github.com/jus-a-dev/LeetCode/tree/master/1014-k-closest-points-to-origin) |
+| [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/jus-a-dev/LeetCode/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/jus-a-dev/LeetCode/tree/master/1421-find-numbers-with-even-number-of-digits) |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/jus-a-dev/LeetCode/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
 | [1642-water-bottles](https://github.com/jus-a-dev/LeetCode/tree/master/1642-water-bottles) |
@@ -679,6 +682,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/jus-a-dev/LeetCode/tree/master/0374-guess-number-higher-or-lower) |
+| [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/jus-a-dev/LeetCode/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 ## String
 |  |
 | ------- |
