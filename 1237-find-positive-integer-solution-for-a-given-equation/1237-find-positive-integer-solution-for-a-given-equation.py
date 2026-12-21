@@ -15,12 +15,23 @@ class Solution:
         ans = []
 
         for a in range(1,1001):
-            for b in range(1,1001):
-                val = customfunction.f(a,b)
-                if(val>z):
+            l = 1
+            r = 1000
+
+            while(l<=r):
+
+                mid = (l+r)//2
+
+                val = customfunction.f(a,mid)
+
+                if(val == z):
+                    ans.append([a,mid])
                     break
-                if( val == z):
-                    ans.append([a,b])
+                elif(val>z):
+                    r = mid - 1
+                else:
+                    l = mid+1
+
                 
         
         return ans
