@@ -856,4 +856,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [2429-design-a-food-rating-system](https://github.com/jus-a-dev/LeetCode/tree/master/2429-design-a-food-rating-system) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/jus-a-dev/LeetCode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/jus-a-dev/LeetCode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
